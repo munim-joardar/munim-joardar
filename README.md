@@ -19,9 +19,9 @@ Some see footage. I see stories.
 
 ### 🛠 My Creative Toolkit
 
-- Adobe Photoshop
-- Adobe Illustrator
-- Adobe Premiere Pro
+- AI
+- Claude
+- Capcut
 - Adobe After Effects
 
 ### 🚀 What I'm Focused On
