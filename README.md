@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hey, I'm Munim Joardar 👋
 
-<!--
-**munim-joardar/munim-joardar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Graphic Designer × Video Editor
 
-Here are some ideas to get you started:
+I turn creative ideas into visual experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some see pixels. I see possibilities.  
+Some see footage. I see stories.
+
+---
+
+### 🎨 What I Do
+
+- Graphic Design & Visual Identity
+- Social Media & Marketing Design
+- Video Editing & Motion Storytelling
+- Promotional Video Creation
+- Creative Visual Content
+
+### 🛠 My Creative Toolkit
+
+- Adobe Photoshop
+- Adobe Illustrator
+- Adobe Premiere Pro
+- Adobe After Effects
+
+### 🚀 What I'm Focused On
+
+- Creating impactful visual designs
+- Exploring creative storytelling through video
+- Building unique digital experiences
+- Continuously improving my creative skills
+
+### 🌐 Connect With Me
+
+- **Portfolio:** Coming Soon
+- **Instagram:** https://www.instagram.com/munim_joardar
+- **Facebook:** https://www.facebook.com/munim.joardar
+- **X:** https://x.com/JoardarMunim
+
+---
+
+### 💡 My Philosophy
+
+*Not just creating visuals. Creating impressions.*
+
+**Designing ideas. Editing emotions. Telling stories.**
+
